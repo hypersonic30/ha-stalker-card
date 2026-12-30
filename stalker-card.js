@@ -1,7 +1,7 @@
 /* Stalker Card – Live-TV, Programm, Filme und Serien aus einem oder mehreren Portalen (Integration "stalker"). */
-const CARD_VERSION = "0.6.1";
+const CARD_VERSION = "0.6.2";
 const CARD_TAG = "stalker-card";
-const HLS_URL = "https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.17/hls.min.js";
+const HLS_URL = "https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.7.5/hls.min.js";
 const PAGE = 60; // Filme je Seite (Server)
 const SHOW_STEP = 80; // Kanäle/Serien je "Mehr"
 const GUIDE_ROWS = 25; // Kanäle je "Mehr" im Programm
